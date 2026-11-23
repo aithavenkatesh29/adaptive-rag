@@ -1,0 +1,5 @@
+system,EM,F1,FullHit,Unanswerable%,Faith,Latency_s,Tokens,LLM_calls,Retr_calls,Est_cost_usd
+naive_rag,0.5,0.6303,0.705,3.5,,1.267,671.17,1.0,1.0,0.0002
+naive_rag+abstain,0.5,0.6303,0.705,3.5,,1.267,671.17,1.0,1.0,0.0002
+always_followup,0.53,0.6731,0.875,2.0,,2.4298,1586.415,2.0,2.0,0.0004
+always_followup+abstain,0.53,0.6731,0.875,2.0,,2.4298,1586.415,2.0,2.0,0.0004

@@ -1,0 +1,15 @@
+datasets
+sentence-transformers
+faiss-cpu
+rank-bm25
+transformers
+torch
+openai
+python-dotenv
+ragas
+numpy
+pandas
+tqdm
+matplotlib
+scikit-learn
+joblib
