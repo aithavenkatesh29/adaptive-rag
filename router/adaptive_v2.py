@@ -41,6 +41,7 @@ class AdaptiveRAGv2:
 
         if out is None:                                   # one follow-up round
             fq, r = followup_query(question, hits)
+            trace["followup_query"] = fq
             trace["llm_calls"] += 1
             trace["tokens"] += _tok(r)
             hits = merge(hits, self.dense.search(fq, k=5), limit=10)

@@ -11,7 +11,7 @@ QUESTIONS_PATH = f"{DATA_DIR}/questions.jsonl"
 # Dataset
 NUM_QUESTIONS = 700      # total sampled from HotpotQA validation
 NUM_DEV = 200            # used for evaluator calibration; the rest is test
-SEED = 42
+SEED = 4
 
 # Chunking (HotpotQA paragraphs are short, so most stay as one chunk)
 CHUNK_WORDS = 200
